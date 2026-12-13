@@ -1,0 +1,20 @@
+# Build outputs & QA renders (track only final animated deck)
+dist/*
+!dist/ISO_IEC_7816_Smart_Cards_Final_Animated.pptx
+_build/
+*.pdf
+*.jpg
+*.png
+!assets/**
+!templates/previews/**
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS / Editors
+.DS_Store
+Thumbs.db
+~$*.pptx

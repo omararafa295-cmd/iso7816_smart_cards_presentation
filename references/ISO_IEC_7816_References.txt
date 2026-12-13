@@ -1,0 +1,39 @@
+ISO/IEC 7816 Protocol - Smart Cards: Architecture, Communication & Applications
+References
+
+Supervised by: Dr. Ahmed Othman
+Team: Omar Mounir Mohamed Arafa, Amr Khaled Hesseny, Omar Mohamed Fawzy, Anas Mohamed Ahmed, Mohamed Nabil
+
+
+ISO/IEC Standards:
+
+[1] ISO/IEC 7810:2019 + Amd 1:2024 - Identification cards: Physical characteristics (includes the requirements of ISO/IEC 7816-1:2011, which was withdrawn in Aug 2024).
+
+[2] ISO/IEC 7816-2:2007 - Identification cards - Integrated circuit cards - Part 2: Cards with contacts - Dimensions and location of the contacts.
+
+[3] ISO/IEC 7816-3:2006 + Amd 1:2025 - Identification cards - Integrated circuit cards - Part 3: Cards with contacts - Electrical interface and transmission protocols.
+
+[4] ISO/IEC 7816-4:2020 + Amd 1:2023 - Identification cards - Integrated circuit cards - Part 4: Organization, security and commands for interchange.
+
+[5] ISO/IEC 7816-5:2004 (Registration of application providers), ISO/IEC 7816-6:2023 + Amd 1:2026 (Interindustry data elements), ISO/IEC 7816-8:2021 + Amd 1:2023 (Commands and mechanisms for security operations), and ISO/IEC 7816-9:2017 + Amd 1:2026 (Commands for card management).
+
+[6] ISO/IEC 7816-10:1999 (Synchronous cards), ISO/IEC 7816-11:2022 (Biometric verification), ISO/IEC 7816-12:2005 + Cor 1:2014 (USB interface), ISO/IEC 7816-13:2007 (Multi-application management), and ISO/IEC 7816-15:2016 + Amd 1:2018 (Cryptographic information application). Note: ISO/IEC 7816-7:1999 is withdrawn, and Part 14 is unused.
+
+[7] ISO/IEC 14443-4:2018 + Amd 1:2021 - Cards and security devices for personal identification - Contactless proximity objects - Part 4: Transmission protocol (T=CL).
+
+
+Domain Specifications, Security & Textbook:
+
+[8] EMVCo (Oct 2022) - EMV Integrated Circuit Card Specifications for Payment Systems, Version 4.4 (Books 1-4).
+
+[9] ETSI TS 102 221 (Smart Cards; UICC-Terminal interface) and 3GPP TS 31.102 (Characteristics of the USIM application).
+
+[10] GSMA SGP.22 (v3.1) - RSP Technical Specification for Consumer eUICC / eSIM.
+
+[11] ICAO Doc 9303 (8th Edition, 2021) - Machine Readable Travel Documents (eMRTD).
+
+[12] FIDO Alliance - Client to Authenticator Protocol (CTAP 2.1 / 2.2).
+
+[13] BSI Common Criteria & TRNG: BSI-CC-PP-0084 (2014 / V2.0-2026), BSI-CC-PP-0117-V2-2023 (3S in SoC), and BSI AIS 20/31 v3.0 (2024).
+
+[14] NIST FIPS 203 (ML-KEM) & FIPS 204 (ML-DSA), Aug 2024; and W. Rankl & W. Effing (2010), Smart Card Handbook (4th ed., John Wiley & Sons, ISBN 978-0-470-74367-6).
