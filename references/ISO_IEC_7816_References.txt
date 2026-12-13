@@ -2,7 +2,7 @@ ISO/IEC 7816 Protocol - Smart Cards: Architecture, Communication & Applications
 References
 
 Supervised by: Dr. Ahmed Othman
-Team: Omar Mounir Mohamed Arafa, Amr Khaled Hesseny, Omar Mohamed Fawzy, Anas Mohamed Ahmed, Mohamed Nabil
+Team: Omar Mounir Mohamed Arafa, Omar Mohamed Fawzy, Amr Khaled Hesseny, Anas Mohamed Ahmed, Mohamed Nabil
 
 
 ISO/IEC Standards:
